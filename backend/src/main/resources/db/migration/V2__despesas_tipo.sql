@@ -1,0 +1,3 @@
+ALTER TABLE despesas_veiculo
+    ADD COLUMN tipo VARCHAR(80) NOT NULL DEFAULT 'PREPARACAO' AFTER veiculo_id;
+
